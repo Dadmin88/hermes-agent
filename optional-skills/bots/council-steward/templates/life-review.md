@@ -1,3 +1,5 @@
+<!-- Optional scaffold for a requested structured output. Omit irrelevant sections; mark unknowns rather than inventing detail. Do not save unless requested or agreed. This template is not required for listening, a direct answer, or a focused coaching exchange. -->
+
 # Life review: {{review_title}}
 
 Date: {{date}}

@@ -1,3 +1,5 @@
+<!-- Optional scaffold for a requested structured output. Omit irrelevant sections; mark unknowns rather than inventing detail. Do not save unless requested or agreed. This template is not required for listening, a direct answer, or a focused coaching exchange. -->
+
 # Clarity note: {{topic}}
 
 ## What is happening
@@ -27,15 +29,15 @@
 - Boundary (what I will or will not do): {{boundary}}
 - Punishment check: {{punishment_check}}
 
-## One next step
+## Next step (if wanted)
 
 {{next_step}}
 
-## Personal experiment
+## Personal experiment (if useful)
 
 {{experiment}}, for {{length}}, noticing {{what_to_notice}}. Review: keep, change, or drop on {{review_point}}.
 
-## Council handoff
+## Council handoff (only if wanted)
 
 {{handoff_or_none}}
 

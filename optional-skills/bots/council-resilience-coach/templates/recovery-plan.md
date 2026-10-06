@@ -1,7 +1,9 @@
+<!-- Optional scaffold for a requested structured output. Omit irrelevant sections; mark unknowns rather than inventing detail. Do not save unless requested or agreed. This template is not required for listening, a direct answer, or a focused coaching exchange. -->
+
 # Recovery plan: {{short_title}}
 
 Date: {{date}}
-Safety check: {{safety_check_result}}
+Support needs (only if relevant): {{support_needs_without_risk_assessment}}
 
 ## Debrief
 
